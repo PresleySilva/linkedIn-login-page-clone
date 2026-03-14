@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(10, 160, 235);
+}
+
+.box-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(10, 160, 235);
+}
+
+.box-form{
+    display: flex;
+    flex-direction: column;
+    height: 420px;
+    width: 350px;
+    background-color: rgb(244, 241, 241);
+    padding: 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    gap: 10px;
+    margin-top: 100px;
+}
+
+#heading2{
+    color: rgb(12, 74, 132);
+    font-weight: bold;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#box{
+    color: white;
+    height: 10px;
+    background-color: rgb(12, 74, 132);
+    border-radius: 4px;
+}
+
+#heading1{
+    font-size: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#email{
+    height: 40px;
+}
+#password{
+    height: 40px;
+}
+#msg{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#for-pass{
+    font-size: 20px;
+    color: rgb(12, 74, 132);
+    margin-top: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#sign-in-btn{
+    height: 40px;
+    background-color: rgb(46, 46, 210);
+    color: white;
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#new-to{
+    color: rgb(12, 74, 132);
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 10px;
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+}
